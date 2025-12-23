@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AllComposition Workspace</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>AllComposition Workspace</h1>
+      <input type="text" id="search" placeholder="Buscar notas o tareas..." />
+    </header>
+
+    <main class="container">
+      <!-- NOTAS -->
+      <section class="card">
+        <h2>📝 Notas</h2>
+        <input type="text" id="noteTitle" placeholder="Título" />
+        <textarea id="noteContent" placeholder="Escribe tu nota..."></textarea>
+        <button id="addNote">Guardar nota</button>
+        <div id="notesList"></div>
+      </section>
+
+      <!-- TAREAS -->
+      <section class="card">
+        <h2>✅ Tareas</h2>
+
+        <select id="filter">
+          <option value="all">Todas</option>
+          <option value="pending">Pendientes</option>
+          <option value="done">Completadas</option>
+        </select>
+
+        <input type="text" id="taskInput" placeholder="Nueva tarea" />
+        <button id="addTask">Agregar tarea</button>
+
+        <div id="taskList"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© AllComposition</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
